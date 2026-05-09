@@ -7,7 +7,7 @@ package ex001; //nome da pasta
 import java.util.Scanner; //scanner é a função de "ReadLine", vc declara ela para que seja possível criar varáveis de entrada
 
 
-public class imc {
+public class Imc {
     // class deve ter o nome do arquivo
     public static void main(String[] args)  { //String[] args demarca as saidas
         System.out.print("Olá! Vamos calcular o seu IMS? ");
